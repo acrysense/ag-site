@@ -99,6 +99,29 @@
 			@include text("m-400");
 		}
 
+		// Ссылка с подписью («Переговорка») — таблетка: рамка у всей ссылки, значок 18 без своего кружка,
+		// через 5 подпись; высота 40, от рамки до значка 13.5 (рамка в макете внутри). Признак — подпись в
+		// ссылке, разметка та же
+		&__social-link:has(&__social-text) {
+			gap: 5px;
+			height: 40px;
+			padding: 0 12.5px;
+			border: 1px solid palette("form-border");
+			border-radius: 20px;
+			transition: border-color $transition-default;
+
+			.footer__social-icon {
+				width: auto;
+				height: auto;
+				border: 0;
+			}
+
+			&:hover,
+			&:focus-visible {
+				border-color: palette("icon-grey");
+			}
+		}
+
 		&__contacts {
 			display: flex;
 			flex-direction: column;

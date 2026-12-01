@@ -6,7 +6,7 @@
 | Поле | Где в разметке | Примечание |
 | --- | --- | --- |
 | Слоган | `.footer__slogan` | верхний регистр задаёт CSS |
-| Соцсети | `.footer__social-link[target=_blank]` | иконка (`linkedin`, `telegram`), подпись необязательна («Переговорка») |
+| Соцсети | `.footer__social-link[target=_blank]` | иконка (`linkedin`, `telegram`, `people`), подпись необязательна. Ссылка с подписью (`.footer__social-text`) показывается таблеткой: значок и текст в одной рамке («Переговорка» — значок `people`), без подписи — круглая кнопка |
 | Контакты | `.footer__contact` | `tel:` и `mailto:` ссылки, иконки `phone`, `mail` |
 | «Предложить тему» | `.footer__suggest` | открывает окно «Предложить тему» (docs/contracts/form.md); без JS — ссылка |
 | Копирайт | `.footer__copyright` | год — с сервера |

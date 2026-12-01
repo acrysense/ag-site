@@ -584,6 +584,11 @@
 			{
 				"icon": "telegram",
 				"label": "Telegram",
+				"url": "#"
+			},
+			{
+				"icon": "people",
+				"label": "Telegram",
 				"text": "Переговорка",
 				"url": "https://t.me/aptekagroup_peregovorka"
 			}
