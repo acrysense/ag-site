@@ -3,11 +3,11 @@
 	закреплены внизу.
 	Одно окно на страницу: кнопка «Откликнуться» в окне вакансии подставляет вакансию (скрытое
 	поле vacancy и подпись под заголовком — data-vacancy-apply, data-vacancy-apply-title).
-	Данные из профиля (ФИО, должность) приходят с бэка; телефон обязателен, почта — из профиля,
-	можно поправить. Отправка — модуль Form (docs/contracts/form.md).
+	Данные из профиля (ФИО, должность) приходят с бэка; телефон обязателен, почту человек вводит сам
+	(из профиля не подставляется). Отправка — модуль Form (docs/contracts/form.md).
 	props: id, title, action, profile { label, name, position }, fields { phone, phonePlaceholder,
-	email, resume, resumePlaceholder, resumeHint, message, messagePlaceholder }, email (из
-	профиля), resume { accept, maxSize, errorSize, errorType }, consent { text, link }, submit,
+	email, resume, resumePlaceholder, resumeHint, message, messagePlaceholder }, email
+	(значение поля; с бэка не передавать), resume { accept, maxSize, errorSize, errorType }, consent { text, link }, submit,
 	success { title, text, close }, open и successOpen (витрина: показать сразу). Контракт — docs/contracts/career.md.
 --}}
 {{#with props}}
